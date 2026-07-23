@@ -37,6 +37,10 @@ export const wedding = {
     time: '11:40 AM – 1:25 PM',
   },
 
+  // Countdown target — the exact muhurtham date & time (ISO, local IST offset)
+  countdownTarget: '2026-08-15T11:40:00+05:30',
+  countdownTitle: 'ముహూర్తానికి మిగిలిన సమయం',
+
   // SECTION 5 — Lagna details (leave blank to show placeholder)
   lagna: {
     lagnam: 'కర్కాటక లగ్నం',

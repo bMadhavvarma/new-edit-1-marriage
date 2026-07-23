@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { Reveal } from '@/components/ornaments'
+import { Countdown } from '@/components/countdown'
 import { wedding } from '@/lib/wedding-data'
 
 export function MuhurthamSection() {
@@ -31,6 +32,8 @@ export function MuhurthamSection() {
             <span className="font-serif text-xs uppercase tracking-[0.3em] text-gold">Muhurtham Time</span>
             <span className="mt-1 font-serif text-2xl text-temple-red">{wedding.muhurtham.time}</span>
           </div>
+
+          <Countdown />
         </div>
       </Reveal>
     </section>
