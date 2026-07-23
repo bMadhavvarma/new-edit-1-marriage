@@ -47,12 +47,12 @@ export const wedding = {
 
   // SECTION 6 — Venue
   venue: {
-    name: 'శ్రీ వేంకటేశ్వర కళ్యాణ మండపం',
-    village: 'గ్రామం : [Village Name]',
-    mandal: 'మండలం : [Mandal Name]',
-    district: 'జిల్లా : [District Name]',
+    name: 'శ్రీ అనంత కొండందరామస్వామి దేవస్థానము',
+    village: 'గ్రామం : బ్రాహ్మణక్రక',
+    mandal: 'మండలం : జాలదంకి',
+    district: 'జిల్లా : నెల్లూరు',
     state: 'రాష్ట్రం : ఆంధ్రప్రదేశ్',
-    mapsUrl: 'https://maps.google.com',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sri+Ananta+Kondandaramaswamy+Temple+Brahmanakraka+Jaladanki+Nellore',
   },
 
   // SECTION 7 — Programme (only events on the card)
@@ -82,8 +82,8 @@ export const wedding = {
 
   // SECTION 10 — Footer
   footer: {
-    contactNumber: '+91 98765 43210',
-    mapsUrl: 'https://maps.google.com',
+    contactNumber: '+91 78934 07402',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sri+Ananta+Kondandaramaswamy+Temple+Brahmanakraka+Jaladanki+Nellore',
     thanks: 'ధన్యవాదాలు',
     auspicious: 'శుభమస్తు',
   },
