@@ -65,11 +65,11 @@ export const wedding = {
       ],
     },
     {
-      title: 'గంధపు కార్యక్రమం',
+      title: 'గంధపు నలుగు',
       date: '15 ఆగస్టు 2026',
       items: [
-        { label: 'Morning', time: '10:35 AM' },
-        { label: 'Lunch', time: '12:00 PM' },
+        { label: 'ఉదయం', time: '10:35 గంటలకు' },
+        { label: 'విందు', time: 'మధ్యాహ్నం 12:00 గంటలకు' },
       ],
     },
   ],
