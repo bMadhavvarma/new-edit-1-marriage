@@ -58,10 +58,10 @@ export const wedding = {
   // SECTION 7 — Programme (only events on the card)
   programme: [
     {
-      title: 'పసుపు కార్యక్రమం',
-      date: '15 ఆగస్టు 2026',
+      title: 'పుష్కర కాలం',
+      date: '15 ఆగస్టు 2026 (శనివారం)',
       items: [
-        { label: 'Morning', time: '12:25 PM' },
+        { label: 'రాత్రి', time: 'గం. 12.25 నిమిషాలకు' },
       ],
     },
     {
