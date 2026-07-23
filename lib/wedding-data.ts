@@ -56,7 +56,7 @@ export const wedding = {
     mandal: 'జలదంకి మండలం',
     district: 'నెల్లూరు జిల్లా',
     state: 'ఆంధ్రప్రదేశ్',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sri+Ananta+Kodandaramaswamy+Temple+Brahmanakraka+Jaladanki+Nellore',
+    mapsUrl: 'https://maps.app.goo.gl/SWSmKMD2q3ACC6b86',
   },
 
   // SECTION 7 — Programme (only events on the card)
