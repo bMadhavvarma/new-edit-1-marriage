@@ -1,9 +1,8 @@
-'use client'
-
-import Image from 'next/image'
-import { motion } from 'framer-motion'
-import { Reveal, CornerFlourish } from '@/components/ornaments'
-import { wedding } from '@/lib/wedding-data'
+'use client';
+import Image from'next/image';
+import { motion } from 'framer-motion';
+import { Reveal, CornerFlourish } from '@/components/ornaments';
+import { wedding } from '@/lib/wedding-data';
 
 function PersonCard({
   role,

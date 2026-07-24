@@ -1,7 +1,6 @@
-'use client'
-
-import { useMemo } from 'react'
-import { motion } from 'framer-motion'
+'use client';
+import { useMemo } from 'react';
+import { motion } from 'framer-motion';
 
 /* Deterministic pseudo-random so server & client match */
 function seeded(seed: number) {

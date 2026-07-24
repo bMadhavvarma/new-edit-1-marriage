@@ -1,10 +1,9 @@
-'use client'
-
-import Image from 'next/image'
-import { motion } from 'framer-motion'
-import { Reveal } from '@/components/ornaments'
-import { Countdown } from '@/components/countdown'
-import { wedding } from '@/lib/wedding-data'
+'use client';
+import Image from'next/image';
+import { motion } from 'framer-motion';
+import { Reveal } from '@/components/ornaments';
+import { Countdown } from '@/components/countdown';
+import { wedding } from '@/lib/wedding-data';
 
 export function MuhurthamSection() {
   return (

@@ -1,8 +1,7 @@
-'use client'
-
-import Image from 'next/image'
-import { Reveal } from '@/components/ornaments'
-import { wedding } from '@/lib/wedding-data'
+'use client';
+import Image from'next/image';
+import { Reveal } from '@/components/ornaments';
+import { wedding } from '@/lib/wedding-data';
 
 export function BlessingsSection() {
   const { bride, groom, blessingsClosing } = wedding
