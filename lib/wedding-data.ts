@@ -14,7 +14,7 @@ export const wedding = {
   bride: {
     name: 'హారిత',
     nameEnglish: 'Haritha',
-    father: 'లెక్కల వెంకటేశ్వర్లు రెడ్డి',
+    father: 'లెక్కల వెంకటేశ్వర్లు రెడ్డి(late)',
     mother: 'లెక్కల సుశీల',
     photo: '/images/bride-placeholder.png',
   },
