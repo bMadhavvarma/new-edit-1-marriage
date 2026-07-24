@@ -12,9 +12,9 @@ export const wedding = {
   dayTelugu: 'శనివారం',
 
   bride: {
-    name: 'హారిత',
+    name: 'హరిత',
     nameEnglish: 'Haritha',
-    father: 'లెక్కల వెంకటేశ్వర్లు రెడ్డి(late)',
+    father: 'లెక్కల వెంకటేశ్వర్లు రెడ్డి(లేట్)',
     mother: 'లెక్కల సుశీల',
     photo: '/images/bride-placeholder.png',
   },
