@@ -91,6 +91,40 @@ export const wedding = {
     thanks: 'ధన్యవాదాలు',
     auspicious: 'శుభమస్తు',
   },
+
+  // SECTION 11 — Family Details
+  family: {
+    bride: {
+      title: 'వధువు కుటుంబం',
+      subtitle: 'కుమారి హరిత వారి కుటుంబం',
+      members: [
+        { role: 'తండ్రి', name: 'లెక్కల వెంకటేశ్వర్లు రెడ్డి (లేట్)', detail: 'గుంటూరు' },
+        { role: 'తల్లి', name: 'లెక్కల సుశీల', detail: 'గృహిణి' },
+        { role: 'అన్న', name: 'లెక్కల రవికుమార్ రెడ్డి', detail: 'వ్యాపారవేత్త, హైదరాబాద్' },
+        { role: 'వదిన', name: 'లెక్కల పద్మావతి', detail: 'గృహిణి' },
+      ],
+    },
+    groom: {
+      title: 'వరుని కుటుంబం',
+      subtitle: 'శ్రీ వేణుగోపాల్ రెడ్డి వారి కుటుంబం',
+      members: [
+        { role: 'తండ్రి', name: 'సూరి శ్రీనివాసులు రెడ్డి', detail: 'వ్యాపారవేత్త, నెల్లూరు' },
+        { role: 'తల్లి', name: 'సూరి సుశీల', detail: 'గృహిణి' },
+        { role: 'అన్న', name: 'సూరి వెంకటేశ్', detail: 'ఇంజనీర్, బెంగళూరు' },
+        { role: 'వదిన', name: 'సూరి మాలతి దేవి', detail: 'గృహిణి' },
+      ],
+    },
+  },
+
+  // SECTION 12 — Blessings Tree
+  blessingsTree: [
+    { name: 'ప్రసాద్ రావు', x: '48%', y: '22%', color: 'pink' },
+    { name: 'సావిత్రి అమ్మ', x: '70%', y: '30%', color: 'blue' },
+    { name: 'రమేష్ కుమార్', x: '18%', y: '42%', color: 'green' },
+    { name: 'మాలతి దేవి', x: '82%', y: '42%', color: 'green' },
+    { name: 'పద్మావతి', x: '28%', y: '60%', color: 'blue' },
+    { name: 'వెంకటేశ్', x: '78%', y: '58%', color: 'pink' },
+  ],
 }
 
 export type Wedding = typeof wedding

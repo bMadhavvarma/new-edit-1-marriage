@@ -1,10 +1,9 @@
-'use client'
-
-import Image from 'next/image'
-import { motion } from 'framer-motion'
-import { MapPin } from 'lucide-react'
-import { Reveal } from '@/components/ornaments'
-import { wedding } from '@/lib/wedding-data'
+'use client';
+import Image from'next/image';
+import { motion } from 'framer-motion';
+import { MapPin } from 'lucide-react';
+import { Reveal } from '@/components/ornaments';
+import { wedding } from '@/lib/wedding-data';
 
 export function VenueSection() {
   const { venue } = wedding

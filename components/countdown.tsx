@@ -1,8 +1,7 @@
-'use client'
-
-import { useEffect, useState } from 'react'
-import { motion } from 'framer-motion'
-import { wedding } from '@/lib/wedding-data'
+'use client';
+import { useEffect, useState } from 'react';
+import { motion } from 'framer-motion';
+import { wedding } from '@/lib/wedding-data';
 
 type TimeLeft = {
   days: number

@@ -1,8 +1,7 @@
-'use client'
-
-import { useEffect, useRef, useState, useCallback } from 'react'
-import { Volume2, VolumeX } from 'lucide-react'
-import { motion, AnimatePresence } from 'framer-motion'
+'use client';
+import { useEffect, useRef, useState, useCallback } from 'react';
+import { Volume2, VolumeX } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
 
 /*
  * Ambient "Nadaswaram + Veena" style drone synthesized with the Web Audio API.

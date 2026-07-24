@@ -1,7 +1,6 @@
-'use client'
-
-import { Reveal } from '@/components/ornaments'
-import { wedding } from '@/lib/wedding-data'
+'use client';
+import { Reveal } from '@/components/ornaments';
+import { wedding } from '@/lib/wedding-data';
 
 export function InvitationMessage() {
   return (
@@ -16,10 +15,10 @@ export function InvitationMessage() {
 
           <h2 className="font-serif text-sm uppercase tracking-[0.35em] text-gold">Invitation</h2>
           <p className="mx-auto mt-5 max-w-xl font-telugu text-lg leading-relaxed text-foreground/85 text-pretty">
-            {wedding.invitationParagraph}
+            {wedding?.invitationParagraph}
           </p>
         </div>
       </Reveal>
     </section>
-  )
+  );
 }
