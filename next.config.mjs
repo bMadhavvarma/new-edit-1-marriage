@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  allowedDevOrigins: ['newedit17009.builtwithrocket.new'],
+
   typescript: {
     ignoreBuildErrors: true,
   },
